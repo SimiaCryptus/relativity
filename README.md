@@ -66,3 +66,9 @@ All CLI tools are pinned in [`rokit.toml`](./rokit.toml). Install or sync them w
 ├── tests/                          # Standalone Lune test suites
 └── scripts/                        # Automation entry points
 ```
+
+## Documentation & Releases
+
+- **Player Guide:** [`COGNOTIK.md`](./COGNOTIK.md)
+- **Repo & Toolchain Guide:** [`TOOLCHAIN.md`](./TOOLCHAIN.md) *(setup, `rojo serve`, Lune tests, `.rbxl` builds, and releasing)*
+- **Latest `.rbxl` Release:** [GitHub Releases](https://github.com/SimiaCryptus/relativity/releases)
