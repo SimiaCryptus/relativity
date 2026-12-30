@@ -1,0 +1,15 @@
+{
+  "id": "relativity",
+  "title": "Relativity",
+  "description": "Sprint, hide, and collect coins across shifting Escher-inspired room networks where walls and ceilings become walkable floors at the press of a button.",
+  "tags": ["Arcade & Tag", "Procedural", "Multiplayer"],
+  "category": "roblox-game",
+  "status": "playable",
+  "players": "1–10",
+  "readme": "COGNOTIK.md",
+  "author": "SimiaCryptus",
+  "order": 5,
+  "section": "games",
+  "icon": "RL",
+  "launchLabel": "Explore Relativity"
+}
